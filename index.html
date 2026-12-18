@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Aayu Universe · Aayushi Karamchandani, creator</title>
+  <meta name="description" content="Aayushi Karamchandani's creator universe: office memes, lifestyle reels, life vlogs and Indore food, across Instagram, YouTube and Facebook." />
+  <meta name="theme-color" content="#0b0614" />
+  <meta property="og:title" content="Aayu Universe · Aayushi Karamchandani" />
+  <meta property="og:description" content="Office memes, lifestyle reels, life vlogs and Indore food. Find every page in one place." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/lenis/lenis.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.min.js",
+        "three/addons/": "./vendor/three/addons/"
+      }
+    }
+  </script>
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#universe">Skip to her pages</a>
+
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__word">
+      <span>A</span><span>A</span><span>Y</span><span>U</span>
+    </div>
+    <div class="loader__bar"><i></i></div>
+    <div class="loader__count"><span class="loader__num">0</span>%</div>
+    <p class="loader__hint">brewing the universe</p>
+  </div>
+
+  <!-- Page transition curtain -->
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__panel"></div>
+    <div class="curtain__panel"></div>
+    <div class="curtain__panel"></div>
+    <div class="curtain__label"></div>
+  </div>
+
+  <!-- Click ripple for outbound links -->
+  <div class="warp" aria-hidden="true"></div>
+
+  <!-- 3D universe -->
+  <canvas id="universe-canvas" aria-hidden="true"></canvas>
+  <div class="fallback-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="planet-tip" aria-hidden="true"><b></b><span></span></div>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span></span></div></div>
+
+  <!-- Scroll progress -->
+  <div class="progress" aria-hidden="true"><i></i></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo" data-nav data-magnetic aria-label="Back to top">
+      <span class="nav__logo-mark">A</span><span class="nav__logo-text">aayu<span>.universe</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#universe" data-nav data-scramble>Pages</a>
+      <a href="#make" data-nav data-scramble>What I make</a>
+      <a href="#collab" data-nav data-scramble>Collab</a>
+    </nav>
+    <button class="nav__burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-magnetic><i></i><i></i></button>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Menu">
+      <a href="#top" data-nav><span>Home</span></a>
+      <a href="#universe" data-nav><span>Pages</span></a>
+      <a href="#make" data-nav><span>What I make</span></a>
+      <a href="#collab" data-nav><span>Collab</span></a>
+    </nav>
+    <div class="menu__socials" data-socials></div>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <p class="eyebrow hero__eyebrow"><span class="pulse"></span> Creator · Storyteller · Professional coffee-breaker</p>
+        <h1 class="hero__title" data-headline aria-label="Aayushi Karamchandani, creator"></h1>
+        <p class="hero__intro" data-intro></p>
+        <div class="hero__dock" data-dock aria-label="Jump to a page"></div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span>scroll the universe</span><i></i></div>
+      <p class="hero__hint" aria-hidden="true">tap a planet ✦</p>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee></div>
+    </div>
+
+    <!-- UNIVERSE: horizontal showcase -->
+    <section class="universe" id="universe" aria-labelledby="universe-title">
+      <div class="universe__head">
+        <p class="eyebrow">01 / The universe</p>
+        <h2 id="universe-title" class="section-title" data-split>Every page, <em>one orbit.</em></h2>
+      </div>
+      <div class="universe__pin">
+        <div class="universe__track" data-track></div>
+      </div>
+    </section>
+
+    <!-- WHAT I MAKE -->
+    <section class="make" id="make" aria-labelledby="make-title">
+      <p class="eyebrow">02 / What I make</p>
+      <h2 id="make-title" class="section-title" data-split>Four flavours of <em>content.</em></h2>
+      <p class="make__note">Hover or tap a card to flip it.</p>
+      <div class="make__grid" data-pillars></div>
+    </section>
+
+    <!-- MARQUEE 2 -->
+    <div class="marquee marquee--alt" aria-hidden="true">
+      <div class="marquee__track" data-marquee data-reverse></div>
+    </div>
+
+    <!-- COLLAB -->
+    <section class="collab" id="collab" aria-labelledby="collab-title">
+      <p class="eyebrow">03 / Let's create</p>
+      <h2 id="collab-title" class="collab__title" data-split>Got a brand, a reel idea <em>or a really good chai spot?</em></h2>
+      <p class="collab__text">Collabs, brand stories and fun ideas are always welcome. Say hi where you like to scroll.</p>
+      <div class="collab__ctas" data-collab></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__big" aria-hidden="true">aayu<span>✦</span>universe</div>
+    <div class="footer__row">
+      <p>© <span data-year></span> Aayushi Karamchandani</p>
+      <div class="footer__links" data-socials></div>
+      <a href="#top" data-nav class="footer__top" data-magnetic>Back to top ↑</a>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">This site needs JavaScript for its 3D universe. Her pages: Instagram @coffeebreak_withaayu and @just.aayuthings, YouTube @aayu_world2901.</p></noscript>
+
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis/lenis.min.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
