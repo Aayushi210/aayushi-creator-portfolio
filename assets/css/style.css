@@ -641,3 +641,16 @@ main, footer { position: relative; z-index: 2; }
   .loader__word span { transform: none; opacity: 1; }
 }
 .reduced-motion .grain { display: none; }
+
+/* Phones: keep the intro readable when the 3D core drifts behind it */
+@media (max-width: 700px) {
+  .hero__intro {
+    color: var(--ink, #f6eefe);
+    background: rgba(11, 6, 20, 0.5);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0.85rem 1rem;
+    border-radius: 18px;
+  }
+}
